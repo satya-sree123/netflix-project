@@ -1,0 +1,190 @@
+.column-3 {
+  width: 100%;
+  padding: 1%;
+  background-image: linear-gradient(
+    to right,
+    #020817,
+    #030a1a,
+    #050c1c,
+    #050e1f,
+    #061022,
+    #061123,
+    #071123,
+    #071224,
+    #081223,
+    #091122,
+    #0a1121,
+    #0b1120
+  );
+  /* height: 750px; */
+}
+
+.bil {
+  margin-bottom: 5%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.bil span {
+  font-size: 220%;
+  font-weight: 500;
+  color: white;
+}
+.but {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  justify-content: end;
+  margin-bottom: 1%;
+}
+.but button {
+  border: none;
+  border-radius: 10px;
+  height: 50%;
+  background-color: #0079ff;
+  color: white;
+  font-weight: 500;
+  width: 22%;
+}
+.total {
+  height: 100px;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  display: flex;
+  padding: 4%;
+  background-color: #ffffff1a;
+}
+.step1-1 {
+}
+.step1-1 img {
+}
+.step1-2 {
+}
+.step1-2 p {
+  color: white;
+}
+.step1-2 span {
+}
+.paid {
+  height: 100px;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  display: flex;
+  padding: 4%;
+  background-color: #ffffff1a;
+}
+.step2-1 {
+}
+.step2-1 img {
+}
+.step2-2 {
+}
+.step2-2 p {
+  color: white;
+}
+.step2-2 span {
+}
+.pending {
+  height: 100px;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  display: flex;
+  padding: 4%;
+  background-color: #ffffff1a;
+}
+.step3-1 {
+}
+.step3-1 img {
+}
+.step3-2 {
+}
+.step3-2 p {
+  color: white;
+}
+.step3-2 span {
+}
+.over {
+  height: 100px;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  display: flex;
+  padding: 4%;
+  background-color: #ffffff1a;
+}
+.step4-1 {
+}
+.step4-1 img {
+}
+.step4-2 {
+}
+.step4-2 p {
+  color: white;
+}
+.step4-2 span {
+}
+.search {
+}
+.search input {
+  width: 50%;
+  height: 35px;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: #ffffff1a;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-bottom: 5%;
+  color: white;
+  outline: none;
+}
+.status select {
+  width: 25%;
+  height: 40px;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: #ffffff1a;
+  margin-bottom: 5%;
+  color: white;
+  padding: 1%;
+  outline: none;
+  cursor: pointer;
+}
+.status option {
+  color: black;
+}
+.status {
+  display: flex;
+  justify-content: end;
+}
+.table {
+  border-collapse: collapse;
+  border: 1px solid black;
+  border-radius: 15px;
+  text-align: center;
+  background-color: #ffffff1a;
+  height: 420px;
+  overflow: auto;
+}
+
+.thea-data {
+  display: flex;
+  color: white;
+  border-bottom: 1px solid white;
+  background-color: #ffffff78;
+  border-radius: 15px 10px 0px 0px;
+  padding: 1%;
+}
+.thea-data th {
+  width: 100%;
+  border-bottom: none;
+}
+.row-data {
+  width: 100%;
+  display: flex;
+  /* gap: 50px; */
+  border-bottom: 1px solid white;
+}
+.row-data td {
+  padding: 7px;
+  width: 100%;
+  color: white;
+}
